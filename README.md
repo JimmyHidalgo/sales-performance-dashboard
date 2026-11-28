@@ -1,32 +1,39 @@
-# Análisis SQL de IMDb
+# Análisis de Gestión y Desempeño Comercial
 
-Proyecto realizado utilizando SQL y PostgreSQL sobre un dataset relacionado con películas, ratings y votos de IMDb.
+## Descripción
 
-Durante el desarrollo trabajé con diferentes consultas para explorar los datos, relacionar tablas y analizar información. El proyecto también me permitió practicar técnicas para organizar consultas más complejas y comprender algunos aspectos del funcionamiento y la optimización de SQL.
+Dashboard interactivo desarrollado en Looker Studio para analizar la gestión comercial, las ventas y el desempeño de un equipo de asesores.
 
-## Contenido
+El proyecto permite visualizar indicadores clave, comparar resultados y explorar el comportamiento de las ventas desde diferentes perspectivas.
 
-- Exploración de datos.
-- Subconsultas.
-- JOINs.
-- Views.
-- Common Table Expressions (CTEs).
-- Window Functions.
-- Análisis de datos.
-- Introducción a la optimización de consultas.
+## Indicadores principales
+
+- Total de gestiones: 4.514
+- Total de ventas: 1.408
+- Contactos efectivos: 4.184
+- Tasa de conversión general: 31,19 %
+- Tasa de conversión sobre contactos efectivos: 33,65 %
+
+## Análisis realizados
+
+- Ventas por producto.
+- Distribución de ventas por modalidad.
+- Desempeño individual de los asesores.
+- Comparación de resultados por supervisor.
+- Duración promedio de los contactos según su resultado.
+- Evolución temporal de las ventas.
+
+## Principales resultados
+
+- Internet Satelital registra el mayor volumen de ventas por producto.
+- La modalidad presencial representa el 55,3 % de las ventas.
+- Juan Campos presenta el mayor volumen de ventas entre los supervisores, con 786 operaciones.
+- Los contactos que finalizaron en ventas presentan una mayor duración promedio.
+- La conversión sobre contactos efectivos alcanza el 33,65 %.
 
 ## Herramientas
 
-- PostgreSQL
-- SQL
-- Visual Studio Code
-
-## Estructura
-
-Los archivos SQL están organizados y numerados según los temas trabajados, desde la exploración inicial hasta el análisis y la optimización.
-
-## Objetivo
-
-Practicar SQL mediante un proyecto aplicado, trabajando con distintas estructuras de consultas y desarrollando progresivamente habilidades para analizar datos utilizando bases de datos relacionales.
-
-Este proyecto forma parte de mi proceso de aprendizaje y preparación para desarrollarme en el área de Data Analytics.
+- Looker Studio
+- Análisis de datos
+- Visualización de datos
+- Indicadores comerciales (KPIs)
